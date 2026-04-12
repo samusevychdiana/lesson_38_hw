@@ -1,0 +1,71 @@
+.btn {
+    background-color: cadetblue;
+    color: aliceblue;
+    padding: 20px 40px;
+    border: none;
+    border-radius: 25px;
+    transition-property: background-color, color;
+    transition-duration: 2s;
+    transition-timing-function: ease;
+}
+
+.btn:hover {
+    background-color: burlywood;
+    color: black;
+}
+
+.square {
+    width: 150px;
+    height: 150px;
+    background-color: cornflowerblue;
+    transition-property: width;
+    transition-duration: 3s;
+    transition-timing-function: ease-in-out;
+}
+
+.square:hover {
+    width: 250px;
+}
+
+.square_two {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(100, 237, 168);
+    transition-property: height, background-color;
+    transition-duration: 3s;
+    transition-timing-function: ease-in;
+}
+
+.square_two:hover {
+    height: 250px;
+    background-color: rgb(200, 162, 236);
+}
+
+.square_three {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(135, 74, 114);
+    transition-property: width;
+    transition-duration: 3s;
+    transition-timing-function: ease-out;
+    transition-delay: 3s;
+}
+
+.square_three:hover {
+    width: 250px;
+}
+
+.square_four {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(197, 140, 210);
+    transition-property: background-color, height;
+    transition-duration: 2s, 3s;
+    transition-timing-function: ease, ease-in;
+    transition-delay: 2s, 5s;
+}
+
+.square_four:hover {
+    background-color: rgb(90, 28, 148);
+    height: 250px;
+}
